@@ -4,7 +4,7 @@ ACR:
 
 1. Create Azure container Registry through Azure Cli or Azure Portal. 
 2. Create secrets for Azure Container Registry in Github
-   ACR = <Login server>,REGISTRY_USERNAME and  REGISTRY_PASSWORD
+   ACR = "Login server",REGISTRY_USERNAME and  REGISTRY_PASSWORD
 
 AKS:
 
